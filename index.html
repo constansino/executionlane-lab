@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExecutionLane Lab</title>
+    <meta
+      name="description"
+      content="ExecutionLane Lab turns a crowded delivery queue into one clear execution lane, a defer list, a risk note, and a forwardable client update."
+    />
+    <meta property="og:title" content="ExecutionLane Lab" />
+    <meta
+      property="og:description"
+      content="Clarify what gets done now, what waits, and how to explain it cleanly."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="halo halo-a"></div>
+    <div class="halo halo-b"></div>
+    <main class="page">
+      <section class="hero panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Delivery focus tool for freelancers and lean teams</p>
+          <h1>ExecutionLane Lab</h1>
+          <p class="hero-text">
+            Turn an overloaded task pile into a single active lane, a defer
+            queue, a risk summary, and a client-safe progress note you can send
+            immediately.
+          </p>
+        </div>
+        <div class="hero-side">
+          <p class="mini-label">Best for</p>
+          <ul>
+            <li>small agencies juggling too many asks</li>
+            <li>freelancers protecting delivery quality</li>
+            <li>operators narrowing work before deadlines</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <section class="panel input-panel">
+          <div class="section-head">
+            <h2>Input</h2>
+            <p>Describe the queue, the pressure, and what outcome matters most.</p>
+          </div>
+
+          <form id="laneForm">
+            <label>
+              Project or engagement
+              <input
+                id="project"
+                name="project"
+                type="text"
+                placeholder="Conversion sprint retainer"
+              />
+            </label>
+
+            <label>
+              Delivery goal
+              <input
+                id="goal"
+                name="goal"
+                type="text"
+                placeholder="Ship the highest-impact launch assets before Friday"
+              />
+            </label>
+
+            <label>
+              Current task queue
+              <textarea
+                id="tasks"
+                name="tasks"
+                rows="6"
+                placeholder="Finalize landing page hero&#10;Approve paid ad copy&#10;Resize social image set&#10;Clean dashboard naming&#10;Polish internal SOP notes"
+              ></textarea>
+            </label>
+
+            <label>
+              Constraint
+              <input
+                id="constraint"
+                name="constraint"
+                type="text"
+                placeholder="Only one review window remains this week"
+              />
+            </label>
+
+            <label>
+              What breaks if focus stays blurry?
+              <input
+                id="risk"
+                name="risk"
+                type="text"
+                placeholder="Launch slips and revisions multiply"
+              />
+            </label>
+
+            <div class="actions">
+              <button type="submit">Build Execution Lane</button>
+              <button type="button" id="sampleBtn" class="ghost">Load Sample</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel output-panel">
+          <div class="section-head">
+            <h2>Output</h2>
+            <p>Copy these blocks into email, Slack, Notion, or call notes.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-head">
+                <h3>Active Lane</h3>
+                <button data-copy="activeLane">Copy</button>
+              </div>
+              <pre id="activeLane"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Deferred Queue</h3>
+                <button data-copy="deferredQueue">Copy</button>
+              </div>
+              <pre id="deferredQueue"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Risk Summary</h3>
+                <button data-copy="riskSummary">Copy</button>
+              </div>
+              <pre id="riskSummary"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Progress Update</h3>
+                <button data-copy="progressUpdate">Copy</button>
+              </div>
+              <pre id="progressUpdate"></pre>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <footer class="panel footer">
+        <div>
+          <p class="mini-label">Crypto payout wallet</p>
+          <code id="walletAddress">0xB3e9568A9cbB624403743340358c85CCce130893</code>
+        </div>
+        <button id="copyWallet" class="ghost">Copy Wallet</button>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
